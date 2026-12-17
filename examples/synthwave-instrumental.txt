@@ -1,0 +1,30 @@
+# ==============================================================================
+# Template 1: Late-Night Outrun Synthwave (Instrumental)
+# Targets: ACE Music v1 Flash, Suno, Udio
+# Tempo / Key: 118 BPM | A minor (8A)
+# ==============================================================================
+
+## Channel 1 — Ordered Style Prompt (ACE Music v1 Flash / Suno Style Box)
+1980s synthwave, nocturnal outrun, driving cinematic mood, 118 bpm, A minor, pulsing Moog analog bassline, gated-reverb LinnDrum snare, warm Juno-106 synth pads, shimmering 16th-note arpeggio, soaring sawtooth lead synth, warm analog tape saturation, wide stereo mix, punchy low-end, instrumental
+
+## Udio Natural-Language Variant
+A nocturnal 1980s outrun synthwave instrumental at 118 BPM in A minor, driven by a pulsing Moog analog bassline and classic gated-reverb LinnDrum snare. Layered with lush Juno-106 pads, a shimmering 16th-note arpeggio, and a soaring sawtooth lead melody. Mixed with warm tape saturation, wide stereo depth, and a tight modern low-end.
+
+## Channel 2 — Inline Structure Script (ACE Music v1 Flash / Suno Lyrics Box)
+[Intro - dark ambient Juno pad, distant filtered 16th-note arpeggio, 8 bars]
+
+[Verse 1 - pulsing Moog eighth-note bass enters with crisp hi-hats and steady kick]
+
+[Pre-Chorus - rising filter sweep, tom fill, harmonic lift into main hook]
+
+[Chorus - full gated-reverb snare, wide stereo pads, bright brassy sawtooth lead melody]
+
+[Verse 2 - tight driving rhythm section, syncopated bell-synth counter-melody]
+
+[Breakdown - drums drop out, half-time lush analog chords, glowing tape delay]
+
+[Build - filtered snare roll, opening low-pass filter on pulsing arp]
+
+[Final Chorus - full peak arrangement, octave-doubled lead synth, maximum stereo width]
+
+[Outro - drums strip back to pulsing bass and warm analog pad decay]

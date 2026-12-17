@@ -1,0 +1,26 @@
+# ==============================================================================
+# Template 3: Dusty Lo-Fi Rhodes Study Beat (Instrumental)
+# Targets: ACE Music v1 Flash, Suno, Udio
+# Tempo / Key: 84 BPM | F major (7B)
+# ==============================================================================
+
+## Channel 1 — Ordered Style Prompt (ACE Music v1 Flash / Suno Style Box)
+lo-fi hip-hop, chillhop study beat, warm nostalgic mellow mood, 84 bpm, F major, dusty Fender Rhodes electric piano jazzy seventh chords, swung boom-bap drums, soft crisp rimshot snare, deep rounded sub bass, subtle vinyl crackle, gentle muted jazz guitar licks, warm cassette tape wobble, intimate cozy bedroom mix, instrumental
+
+## Udio Natural-Language Variant
+A warm, nostalgic lo-fi hip-hop study instrumental at 84 BPM in F major, anchored by jazzy Fender Rhodes seventh chords and a relaxed, heavily swung boom-bap drum groove with soft rimshots and rounded sub bass. Textured with subtle vinyl crackle, gentle cassette warmth, and sparse muted jazz guitar phrases in an intimate bedroom mix.
+
+## Channel 2 — Inline Structure Script (ACE Music v1 Flash / Suno Lyrics Box)
+[Intro - solo Fender Rhodes warm seventh chords, faint rain and soft vinyl crackle, 4 bars]
+
+[Beat Drop - relaxed swung boom-bap kick, soft rimshot snare, rounded sub bass enters]
+
+[Section A - main Rhodes progression repeats with subtle electric piano bell voicings]
+
+[Variation - warm muted hollow-body jazz guitar enters with sparse melodic counter-phrases]
+
+[Breakdown - drums mute for 4 bars, filtered Rhodes chords with gentle tape flutter]
+
+[Section B - swung drums and sub bass return, Rhodes and muted jazz guitar trade soft motifs]
+
+[Outro - drums fade away, lingering Fender Rhodes major ninth chord with vinyl texture decay]

@@ -1,0 +1,52 @@
+# ==============================================================================
+# Template 2: Symphonic Gothic J-Rock (Vocal)
+# Targets: ACE Music v1 Flash, Suno, Udio
+# Tempo / Key: 146 BPM | E minor (9A)
+# ==============================================================================
+
+## Channel 1 — Ordered Style Prompt (ACE Music v1 Flash / Suno Style Box)
+symphonic gothic J-rock, dramatic dark anime rock, urgent theatrical mood, 146 bpm, E minor, distorted twin lead guitars, rapid double-kick rock drums, ornate baroque harpsichord arpeggios, sweeping minor string ostinato, expressive female mezzo-soprano vocal, crisp emotional belting, stacked choir chorus harmonies, modern tight rock mix, clear vocal presence
+
+## Udio Natural-Language Variant
+A high-energy symphonic gothic J-rock anthem at 146 BPM in E minor, combining tight distorted twin guitars and fast double-kick drums with baroque harpsichord runs and a sweeping string ostinato. Fronted by an expressive female mezzo-soprano vocalist delivering intimate verses and soaring belted choruses backed by dramatic stacked harmonies in a crisp modern rock mix.
+
+## Channel 2 — Inline Structure Script (ACE Music v1 Flash --lyrics-file / Suno)
+[Intro - solo baroque harpsichord arpeggio in E minor, swelling strings, explosive guitar crash]
+
+[Verse 1 - tight palm-muted guitar chug, driving bass, intimate breathy female vocal]
+Shadows climb the stained-glass spire tonight
+Silver chimes divide the fading light
+Every vow we carved into the stone
+Echoes back across the hall alone
+
+[Pre-Chorus - rapid snare build, rising violin ostinato, vocal lifts in intensity]
+Hold the flame before the midnight bell
+Break the silence of the velvet spell
+
+[Chorus - full double-kick drums, soaring twin lead guitars, powerful belted vocal with choir harmonies]
+Run through the crimson rain, we never turn away
+Chasing the broken crown until the break of day
+Even if the cathedral falls to dust below
+Strike the final chord and let the wildfire glow
+
+[Interlude - virtuosic neo-classical electric guitar and harpsichord duet]
+
+[Verse 2 - pulsing bass and tom groove, staccato strings, tense controlled delivery]
+Footsteps race along the iron stair
+Sparks of embers drifting in the air
+No more hiding behind gilded glass
+Every shadow knows this night won't last
+
+[Bridge - half-time symphonic strings and soft piano, fragile close-mic vocal building to high belt]
+Can you hear the distant bells still ring
+Through the ashes of the songs we sing
+Raise the banner high into the storm
+From the quiet dark a new dawn is born
+
+[Final Chorus - maximum energy, key-lift feel, double-kick drums, soaring harmonized vocal hook]
+Run through the crimson rain, we never turn away
+Chasing the broken crown until the break of day
+Even if the cathedral falls to dust below
+Strike the final chord and let the wildfire glow
+
+[Outro - blazing twin-guitar riff, dramatic string stabs, sudden clean harpsichord resolve]
